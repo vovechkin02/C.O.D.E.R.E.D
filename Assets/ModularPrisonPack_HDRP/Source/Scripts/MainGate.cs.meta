@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: db95b950ce4b8e942b56710a693ab0e7
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Source/Scripts/MainGate.cs
+  uploadId: 452801

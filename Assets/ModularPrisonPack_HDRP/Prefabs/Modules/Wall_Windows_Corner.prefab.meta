@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b1ec2fcab0a58b34c9b5dd36433bcf5a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Prefabs/Modules/Wall_Windows_Corner.prefab
+  uploadId: 452801

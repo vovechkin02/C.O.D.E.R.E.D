@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: fb96858405719dc41a3f0519c028c12e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Prefabs/Modules/Exterior/Wall_Perimeter_Roof.prefab
+  uploadId: 452801

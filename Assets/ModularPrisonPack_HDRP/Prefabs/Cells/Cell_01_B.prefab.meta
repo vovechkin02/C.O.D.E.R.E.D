@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f366571d6fff8f4488c1516e71befbfd
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Prefabs/Cells/Cell_01_B.prefab
+  uploadId: 452801

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: fb24f32dacafb57479fd9c5bd140072d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Prefabs/Modules/Wall_Interior_Caps.prefab
+  uploadId: 452801

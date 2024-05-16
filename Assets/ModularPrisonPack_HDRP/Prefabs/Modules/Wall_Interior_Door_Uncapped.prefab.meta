@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a3da1f474a5f6434fac2c216cd0bd6c9
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Prefabs/Modules/Wall_Interior_Door_Uncapped.prefab
+  uploadId: 452801

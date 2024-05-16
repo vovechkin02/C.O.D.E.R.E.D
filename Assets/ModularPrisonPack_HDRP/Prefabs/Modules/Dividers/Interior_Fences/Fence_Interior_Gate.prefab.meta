@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: bd6501e59a666304c86dd26684fb738b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Prefabs/Modules/Dividers/Interior_Fences/Fence_Interior_Gate.prefab
+  uploadId: 452801

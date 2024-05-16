@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e8853e63e82823640ab537ddbfd239e0
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Prefabs/Modules/Ceiling_Lights_OneSided.prefab
+  uploadId: 452801

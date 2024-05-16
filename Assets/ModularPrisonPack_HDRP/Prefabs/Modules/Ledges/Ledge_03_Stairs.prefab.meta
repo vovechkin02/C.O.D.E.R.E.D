@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c0f396f4e60097e418de9c7b531342ca
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Prefabs/Modules/Ledges/Ledge_03_Stairs.prefab
+  uploadId: 452801

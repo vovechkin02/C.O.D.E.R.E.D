@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 44848fd95fc117b4c8b6c156b895b10b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 8574412962073106934
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Source/_TerrainAutoUpgrade/layer_Ground_Gravel_AlbedoSmoothnessGround_Gravel_Normal(8.000,8.000)(0.000,0.000)(0.000,0.000,0.000),0.000,0.000.terrainlayer
+  uploadId: 452801

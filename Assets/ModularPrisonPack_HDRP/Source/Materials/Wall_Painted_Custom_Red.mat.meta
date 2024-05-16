@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 340f59287b0e1b44f8b6e6ad792545cd
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Source/Materials/Wall_Painted_Custom_Red.mat
+  uploadId: 452801

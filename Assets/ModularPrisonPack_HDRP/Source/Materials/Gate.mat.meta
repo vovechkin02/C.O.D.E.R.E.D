@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 165b7d0269b204041a191e3f783335fb
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Source/Materials/Gate.mat
+  uploadId: 452801

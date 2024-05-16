@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d55694f29d0924042b2d31dd937326c0
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Prefabs/Modules/Wall_Interior_Bathroom.prefab
+  uploadId: 452801

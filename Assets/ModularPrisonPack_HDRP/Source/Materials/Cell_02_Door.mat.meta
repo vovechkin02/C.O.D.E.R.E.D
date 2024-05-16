@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c53d62a1df6330e41af452926b256516
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Source/Materials/Cell_02_Door.mat
+  uploadId: 452801

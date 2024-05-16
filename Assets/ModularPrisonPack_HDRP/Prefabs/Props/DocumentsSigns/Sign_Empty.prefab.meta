@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: de8395825b4d2d74b970d4573d13e2ea
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Prefabs/Props/DocumentsSigns/Sign_Empty.prefab
+  uploadId: 452801

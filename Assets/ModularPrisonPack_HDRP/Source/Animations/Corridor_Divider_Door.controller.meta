@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 962f5f045b6878344bddd0849794bc8c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Source/Animations/Corridor_Divider_Door.controller
+  uploadId: 452801

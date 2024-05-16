@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 906758b2b3ca12d4b8b238f1d9106ae9
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Prefabs/Modules/Wall_Interior_Gate_Dualfloor_Uncapped.prefab
+  uploadId: 452801

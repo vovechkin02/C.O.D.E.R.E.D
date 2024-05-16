@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f8dcd961ae584744b904fec6b6e4b944
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Prefabs/Modules/Ledges/Rails_01_Corner.prefab
+  uploadId: 452801

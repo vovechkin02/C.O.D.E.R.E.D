@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 9e4889556d71a494690bb2f5a3ec9c5c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Prefabs/Modules/Floor_Elevated_SM.prefab
+  uploadId: 452801

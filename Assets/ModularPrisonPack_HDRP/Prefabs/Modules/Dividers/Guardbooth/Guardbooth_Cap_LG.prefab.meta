@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ea6b5af885cc06a41895ca6e06f54d5b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Prefabs/Modules/Dividers/Guardbooth/Guardbooth_Cap_LG.prefab
+  uploadId: 452801

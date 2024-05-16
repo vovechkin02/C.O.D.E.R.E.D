@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 951c0e34aab31344a9af6cc1486d68a1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Prefabs/Props/WetFloorSign_Closed.prefab
+  uploadId: 452801

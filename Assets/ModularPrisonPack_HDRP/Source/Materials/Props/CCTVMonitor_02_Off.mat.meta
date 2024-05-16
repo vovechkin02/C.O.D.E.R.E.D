@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 389de9683a1bd9c4384dd2647c4233d0
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Source/Materials/Props/CCTVMonitor_02_Off.mat
+  uploadId: 452801

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 55e39125da5d210428699837b6a22054
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Prefabs/Modules/Wall_Crown_LG_Corner_Inner.prefab
+  uploadId: 452801

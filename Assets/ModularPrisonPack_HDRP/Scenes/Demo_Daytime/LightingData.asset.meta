@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d7d54742a84f6834cad0823bd07bfbaf
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 112000000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Scenes/Demo_Daytime/LightingData.asset
+  uploadId: 452801

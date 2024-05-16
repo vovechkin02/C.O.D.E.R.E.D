@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 142c58cb15fd409409d47e4f7b093621
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Source/Materials/Windows_SM_Glass.mat
+  uploadId: 452801

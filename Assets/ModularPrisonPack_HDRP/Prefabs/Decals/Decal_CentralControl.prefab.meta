@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d1cb5ea7c71318644b495447ce14587c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Prefabs/Decals/Decal_CentralControl.prefab
+  uploadId: 452801

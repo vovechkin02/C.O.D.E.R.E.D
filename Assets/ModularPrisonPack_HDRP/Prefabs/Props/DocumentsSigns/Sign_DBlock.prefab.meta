@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 85836b99dd831b94d960e58c93729688
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202987
+  packageName: Modular Prison Pack HDRP
+  packageVersion: 1.0
+  assetPath: Assets/ModularPrisonPack_HDRP/Prefabs/Props/DocumentsSigns/Sign_DBlock.prefab
+  uploadId: 452801
